@@ -5,6 +5,9 @@ A powerful Next.js application for creating stunning SVG gradient backgrounds wi
 ## Features
 
 - **Real-time Preview**: See your gradient backgrounds update instantly as you modify colors
+- **Advanced Color Picker**: Interactive color wheel for intuitive color selection with two modes:
+  - **Free Mode**: Manually select two colors independently
+  - **Recommended Mode**: System suggests optimal color combinations based on color theory
 - **Custom Color Palettes**: Add up to 8 colors to create unique gradients
 - **Preset Templates**: Choose from professionally designed color combinations
 - **API Integration**: Generate gradients programmatically via REST API
